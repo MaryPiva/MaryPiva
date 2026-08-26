@@ -1,11 +1,12 @@
 # 👩‍💻 Mariane Piva
 
-**`Software Engineer`**  
+**`Junior Software Developer`**  
 
-💡 Passionate about technology, innovation, and software development. Currently studying Software Engineering, always striving to write clean, efficient, and scalable code. I love learning new technologies and sharing knowledge with the community.  
+💡 Software Engineering graduate passionate about technology, innovation, and software development. Focused on writing clean, efficient, and scalable code while continuously learning new technologies.
 
-📍 **Location:** London - England  
-📚 **Currently studying:** .NET  
+📍 Location: Manchester, England
+📚 Currently learning: Back-End Development with C# and .NET
+🚀 Open to Front-End, Back-End, and Junior Software Developer opportunities
 
 🚀 **Always exploring new technologies and challenges!**  
 
