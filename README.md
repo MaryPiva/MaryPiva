@@ -45,7 +45,12 @@
   <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="40" height="40"/>
+  
+</p>
+
+### CMS
+<p align="left">
+<img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress" width="40" height="40">
 </p>
 
 ---
