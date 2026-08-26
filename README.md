@@ -4,9 +4,9 @@
 
 💡 Software Engineering graduate passionate about technology, innovation, and software development. Focused on writing clean, efficient, and scalable code while continuously learning new technologies.
 
-📍 Location: Manchester, England
-📚 Currently learning: Back-End Development with C# and .NET
-🚀 Open to Front-End, Back-End, and Junior Software Developer opportunities
+📍 Location: Manchester, England <br>
+📚 Currently learning: BackEnd Development with C# and .NET<br>
+🚀 Open to Front-End, BackEnd, and Junior Software Developer opportunities<br>
 
 🚀 **Always exploring new technologies and challenges!**  
 
