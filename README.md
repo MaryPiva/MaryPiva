@@ -55,18 +55,6 @@
 
 ---
 
-## 📊 **GitHub Stats**
-
-<div align="center">
-  <img width="51%" src="https://github-readme-stats.vercel.app/api?username=MaryPiva&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaryPiva&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9"/>
-</div>
-
-## 🏆 **GitHub Trophies**
-
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=MaryPiva&theme=tokyonight"/>
-</p>
 
 ---
 
