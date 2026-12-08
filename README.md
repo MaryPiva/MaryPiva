@@ -4,18 +4,17 @@
 
 💡 Software Engineering graduate passionate about technology, innovation and software development. Currently developing my full-stack development skills through academic and personal projects, with a focus on building practical software solutions.
 
-📍 Location: Manchester, England
-📚 Currently learning: Full-Stack Development, C#, .NET, TypeScript, React and Next.js.
-🎮 Exploring Low-Code Development and Visual Scripting with Unreal Engine 5 Blueprints.
-🚀 Open to Graduate and Junior Software Developer opportunities.
+📍 Location: Manchester, England <br>
+📚 Currently learning: Full-Stack Development, C#, .NET, TypeScript, React and Next.js.<br>
+🎮 Exploring Low-Code Development and Visual Scripting with Unreal Engine 5 Blueprints.<br>
+🚀 Open to Graduate and Junior Software Developer opportunities.<br>
 🌱 Committed to continuous learning, problem-solving and professional growth.
 
 ---
 
 ## 🔗 **Connect with me**
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariane-generoso-piva-329a0118a/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=for-the-badge&logo=react&logoColor=white)]()
-[![E-mail](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](marianepiva53@gmail.com)
+[![E-mail](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mari.devpro@gmail.com)
 
 ---
 
@@ -53,6 +52,19 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" title="Visual Studio" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="Visual Studio Code" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" width="40" height="40"/>
+</p>
+### Low-Code & Visual Scripting
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" title="Unreal Engine 5" width="40" height="40"/>
+</p>
+
+Unreal Engine 5 | Blueprint Visual Scripting
+
+### Currently Learning
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="TypeScript" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" title="Next.js" width="40" height="40"/>
 </p>
 
 ### CMS
