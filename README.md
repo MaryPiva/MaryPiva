@@ -1,14 +1,14 @@
 # 👩‍💻 Mariane Piva
 
-**`Junior Software Developer`**  
+**`Graduate Software Developer | Aspiring Full-Stack Developer`**  
 
-💡 Software Engineering graduate passionate about technology, innovation, and software development. Focused on writing clean, efficient, and scalable code while continuously learning new technologies.
+💡 Software Engineering graduate passionate about technology, innovation and software development. Currently developing my full-stack development skills through academic and personal projects, with a focus on building practical software solutions.
 
-📍 Location: Manchester, England <br>
-📚 Currently learning: Back-End Development with C# and .NET<br>
-🚀 Open to Front-End, Back-End, and Junior Software Developer opportunities<br>
-
-🚀 **Always exploring new technologies and challenges!**  
+📍 Location: Manchester, England
+📚 Currently learning: Full-Stack Development, C#, .NET, TypeScript, React and Next.js.
+🎮 Exploring Low-Code Development and Visual Scripting with Unreal Engine 5 Blueprints.
+🚀 Open to Graduate and Junior Software Developer opportunities.
+🌱 Committed to continuous learning, problem-solving and professional growth.
 
 ---
 
@@ -32,20 +32,27 @@
 
 ### Back-End
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" title="C#" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" title="ASP.NET Core" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" title="Entity Framework Core" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" title="REST APIs - Swagger" width="40" height="40"/>
+  
 </p>
 
 ### Database
- <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40"/>
- </p>
- 
-### Tools
-  <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="40" height="40">
-  
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqldeveloper/sqldeveloper-original.svg" title="SQL" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" title="PL/SQL" width="40" height="40"/>
+</p>
+
+### Development Tools
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" title="Visual Studio" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="Visual Studio Code" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" width="40" height="40"/>
 </p>
 
 ### CMS
@@ -54,7 +61,11 @@
 </p>
 
 ---
+## 🚀 Featured Projects
 
+- **[ProEventos](https://github.com/MaryPiva/PROEVENTOS)** | Full-stack event management application using Angular, ASP.NET Core, REST APIs and Entity Framework.
+- **[Echoes of the Fallen](https://github.com/MaryPiva/EchoesOfTheFallen)** | Action RPG currently in development using Unreal Engine 5 and Blueprint Visual Scripting.
+- **[E-commerce Landing Page](https://github.com/MaryPiva/E-commerce-Landing-Page)** | Responsive web application using HTML5, CSS3 and JavaScript.
 
 ---
 
